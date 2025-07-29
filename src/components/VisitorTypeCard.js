@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import avatarHi from '../assets/avatar_hi.png';
 
 function VisitorTypeCard() {
   const [selectedType, setSelectedType] = useState(null);
@@ -130,6 +131,13 @@ function VisitorTypeCard() {
             }`}
           >
             <div className="text-center mb-8">
+              <div className="mb-6">
+                <img 
+                  src={avatarHi} 
+                  alt="Welcome Avatar" 
+                  className="w-24 h-24 mx-auto rounded-full shadow-lg"
+                />
+              </div>
               <h3 className="text-3xl font-semibold text-gray-900 dark:text-white mb-3">
                 Welcome.
               </h3>
