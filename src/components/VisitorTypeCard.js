@@ -130,7 +130,7 @@ function VisitorTypeCard() {
               isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
             }`}
           >
-            {!selectedType && (
+            {!selectedType && !showCustomInput && (
               <div className="text-center mb-8">
                 <div className="mb-6">
                   <img 
