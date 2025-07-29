@@ -5,6 +5,7 @@ import Skills from './components/Skills';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
 import ContactModal from './components/ContactModal';
+import VisitorTypeCard from './components/VisitorTypeCard';
 import Footer from './components/Footer';
 import './index.css';
 
@@ -61,6 +62,7 @@ function App() {
       <Skills />
       <Footer />
       <ContactModal isOpen={showContactModal} onClose={() => setShowContactModal(false)} darkMode={darkMode} />
+      <VisitorTypeCard />
     </div>
   );
 }
