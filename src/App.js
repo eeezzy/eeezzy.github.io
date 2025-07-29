@@ -13,19 +13,25 @@ function App() {
   const [darkMode, setDarkMode] = useState(false);
   const [showContactModal, setShowContactModal] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
+  const [visitorCardCompleted, setVisitorCardCompleted] = useState(false);
 
   useEffect(() => {
-    // 페이지 로드 시 페이드인 효과
-    const timer = setTimeout(() => {
-      setIsLoaded(true);
-    }, 100);
-    
-    return () => clearTimeout(timer);
-  }, []);
+    // 방문자 카드가 완료된 후에만 페이드인 효과 시작
+    if (visitorCardCompleted) {
+      const timer = setTimeout(() => {
+        setIsLoaded(true);
+      }, 100);
+      
+      return () => clearTimeout(timer);
+    }
+  }, [visitorCardCompleted]);
+
+  // 방문자 카드가 완료되지 않았을 때는 기본적으로 보이도록 설정
+  const shouldShowContent = visitorCardCompleted ? isLoaded : true;
 
   return (
     <div className={`${darkMode ? 'dark bg-gray-900 text-white' : 'bg-white text-gray-900'} transition-all duration-2000 ease-out ${
-      isLoaded ? 'opacity-100' : 'opacity-0'
+      shouldShowContent ? 'opacity-100' : 'opacity-0'
     }`}>
       <button
         onClick={() => setDarkMode(!darkMode)}
@@ -55,14 +61,14 @@ function App() {
       >
         📧 Contact
       </button>
-      <Hero />
+      <Hero visitorCardCompleted={visitorCardCompleted} />
       <About />
       <Experience />
       <Projects />
       <Skills />
       <Footer />
       <ContactModal isOpen={showContactModal} onClose={() => setShowContactModal(false)} darkMode={darkMode} />
-      <VisitorTypeCard />
+      <VisitorTypeCard onComplete={() => setVisitorCardCompleted(true)} />
     </div>
   );
 }

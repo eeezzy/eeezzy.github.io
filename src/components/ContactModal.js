@@ -25,8 +25,8 @@ function ContactModal({ isOpen, onClose, darkMode = false }) {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60">
-      <div className="rounded-xl shadow-2xl w-[90vw] max-w-2xl p-8 relative" style={{ backgroundColor: darkMode ? '#1f2937' : '#FFFFFF' }}>
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60 p-4">
+      <div className="rounded-xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-8 relative" style={{ backgroundColor: darkMode ? '#1f2937' : '#FFFFFF' }}>
         <button
           className="absolute top-4 right-6 text-3xl z-10 transition-colors"
           style={{ color: darkMode ? '#ffffff' : '#1B3C53' }}

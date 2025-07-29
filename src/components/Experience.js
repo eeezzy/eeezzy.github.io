@@ -4,16 +4,15 @@ function Experience() {
   const experiences = [
     {
       company: "LG AI Research",
-      position: "AI Research Intern",
-      period: "May 2024 - Aug 2024",
-      location: "Seoul, South Korea",
-      description: "Conducted research on large language models and computer vision applications. Developed and optimized deep learning models for real-world deployment.",
-      skills: ["Python", "PyTorch", "TensorFlow", "Computer Vision", "NLP", "Git"],
+      position: "Computer Vision Data Engineer Intern",
+      period: "May 2025 - Aug 2025",
+      location: "",
+      description: "Developed LG's first VLM, Exaone 4.0 VL.",
+      skills: ["Python", "PyTorch", "TensorFlow", "Computer Vision", "Git", "Selenium", "OpenCV", "Transformers"],
       highlights: [
-        "Researched and implemented state-of-the-art transformer architectures for vision-language tasks",
-        "Optimized model performance and reduced inference time by 40% through quantization techniques",
-        "Collaborated with research team to develop novel approaches for multimodal AI applications",
-        "Presented findings at weekly research seminars and contributed to technical documentation"
+        "Executed Exaone VL model inference and evaluation using Python, analyzing predictions and accuracy across diverse benchmark datasets to validate visual question answering (VQA) performance",
+        "Automated a scalable image pipeline using Python, Selenium, OpenCV , and Transformers, reducing manual work by 10+ hrs/week and accelerating dataset curation for Exaone VL",
+        "Optimized CI/CD/CT training pipeline for computer vision by labeling, classifying, and enriching 5,000+ scanned documents"
       ]
     }
   ];

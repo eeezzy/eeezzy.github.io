@@ -1,27 +1,34 @@
 import { useState, useEffect } from 'react';
 
-function Hero() {
+function Hero({ visitorCardCompleted }) {
   const [text, setText] = useState('');
   const [isVisible, setIsVisible] = useState(false);
   const fullText = "I'm I Gy Chen.";
   
   useEffect(() => {
-    // 페이지 로드 시 페이드인 효과
-    setIsVisible(true);
-    
-    // 타이핑 효과
-    let index = 0;
-    const timer = setInterval(() => {
-      if (index < fullText.length) {
-        setText(fullText.slice(0, index + 1));
-        index++;
-      } else {
-        clearInterval(timer);
-      }
-    }, 100);
-    
-    return () => clearInterval(timer);
-  }, []);
+    // 방문자 카드가 완료된 후에만 애니메이션 시작
+    if (visitorCardCompleted) {
+      // 페이드인 효과
+      setIsVisible(true);
+      
+      // 타이핑 효과
+      let index = 0;
+      const timer = setInterval(() => {
+        if (index < fullText.length) {
+          setText(fullText.slice(0, index + 1));
+          index++;
+        } else {
+          clearInterval(timer);
+        }
+      }, 100);
+      
+      return () => clearInterval(timer);
+    } else {
+      // 방문자 카드가 완료되지 않았을 때는 기본 텍스트 표시
+      setText(fullText);
+      setIsVisible(true);
+    }
+  }, [visitorCardCompleted]);
 
   return (
     <section className="min-h-screen flex flex-col justify-center items-center bg-white dark:bg-gray-900 px-6 text-center">

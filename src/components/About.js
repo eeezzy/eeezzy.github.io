@@ -10,12 +10,12 @@ function About() {
         alt="Background"
         className="absolute inset-0 w-full h-full object-cover object-[center_30%] opacity-30"
         />
-            <div className="relative z-10 max-w-3xl mx-auto px-4 text-center">
+            <div className="relative z-10 max-w-5xl mx-auto px-4 text-center">
                 <h2 className="text-4xl font-bold mb-6">About Me</h2>
                 <p className="text-xl leading-relaxed text-center">
-                I'm a rising senior at UC Berkeley studying Computer Science and Statistics. 
-                I'm passionate about building clean, performant, and thoughtful software that solves real-world problems. 
-                My interests include machine learning, web development, and data science.
+                I’m a rising senior at UC Berkeley, double majoring in Computer Science and Statistics.<br /> 
+                Curious by nature, I thrive on learning new things and taking on fresh challenges.<br />
+                I’m especially interested in AI, web development, and data science. I am recently diving deeper into vision-language models (VLM) and applications (VLA). 
                 </p>
             </div>
         </section>

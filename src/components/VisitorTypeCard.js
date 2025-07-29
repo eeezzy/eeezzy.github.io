@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import avatarHi from '../assets/avatar_hi.png';
 
-function VisitorTypeCard() {
+function VisitorTypeCard({ onComplete }) {
   const [selectedType, setSelectedType] = useState(null);
   const [isDismissed, setIsDismissed] = useState(false);
   const [showOverlay, setShowOverlay] = useState(true);
@@ -60,11 +60,15 @@ function VisitorTypeCard() {
       console.log('❌ Error saving data:', error);
     }
 
-    // 1초 후 카드와 오버레이 숨기기
+    // 0.2초 후 카드와 오버레이 숨기기
     setTimeout(() => {
       setIsDismissed(true);
       setShowOverlay(false);
-    }, 1000);
+      // 완료 콜백 호출
+      if (onComplete) {
+        onComplete();
+      }
+    }, 200);
   };
 
   const handleCustomSubmit = async () => {
@@ -111,11 +115,15 @@ function VisitorTypeCard() {
       console.log('❌ Error saving custom data:', error);
     }
 
-    // 1초 후 카드와 오버레이 숨기기
+    // 0.2초 후 카드와 오버레이 숨기기
     setTimeout(() => {
       setIsDismissed(true);
       setShowOverlay(false);
-    }, 1000);
+      // 완료 콜백 호출
+      if (onComplete) {
+        onComplete();
+      }
+    }, 200);
   };
 
   if (isDismissed) return null;
