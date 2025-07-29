@@ -50,7 +50,7 @@ function VisitorTypeCard() {
         url: visitorData.url
       });
       
-      const response = await fetch(`${scriptUrl}?${params.toString()}`, {
+      await fetch(`${scriptUrl}?${params.toString()}`, {
         method: 'GET',
         mode: 'no-cors' // CORS 문제 해결
       });
