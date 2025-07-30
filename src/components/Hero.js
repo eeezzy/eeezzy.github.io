@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
+import SplashCursor from './SplashCursor';
 
 function Hero({ visitorCardCompleted }) {
   const [text, setText] = useState('');
   const [isVisible, setIsVisible] = useState(false);
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const fullText = "I'm I Gy Chen.";
   
   useEffect(() => {
@@ -31,28 +31,17 @@ function Hero({ visitorCardCompleted }) {
     }
   }, [visitorCardCompleted]);
 
-  // 마우스 위치 추적
-  useEffect(() => {
-    const handleMouseMove = (e) => {
-      setMousePosition({ x: e.clientX, y: e.clientY });
-    };
 
-    window.addEventListener('mousemove', handleMouseMove);
-    return () => window.removeEventListener('mousemove', handleMouseMove);
-  }, []);
 
   return (
     <section className="min-h-screen flex flex-col justify-center items-center bg-white dark:bg-gray-900 px-6 text-center relative overflow-hidden">
-      {/* 마우스 호버 배경 효과 - Hero 섹션에만 제한 */}
-      <div 
-        className="absolute inset-0 pointer-events-none transition-all duration-300"
-        style={{
-          background: `radial-gradient(800px circle at ${mousePosition.x}px ${mousePosition.y}px, rgba(29, 78, 216, 0.08), transparent 80%)`
-        }}
-      />
+      {/* SplashCursor 컴포넌트 - Hero 섹션에만 제한 */}
+      <div className="absolute inset-0">
+        <SplashCursor />
+      </div>
       
       <div 
-        className={`transition-all duration-1000 ease-out relative z-10 ${
+        className={`transition-all duration-1000 ease-out relative z-20 ${
           isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
         }`}
       >
@@ -66,7 +55,7 @@ function Hero({ visitorCardCompleted }) {
         <div className="mt-8 flex gap-4 flex-wrap justify-center opacity-0 animate-fade-in" style={{ animationDelay: '2s', animationFillMode: 'forwards' }}>
           <a
             href="#about"
-            className="px-6 py-3 border border-gray-300 rounded-full text-gray-800 hover:bg-gray-100 transition dark:border-gray-600 dark:text-white dark:hover:bg-gray-800 transform hover:scale-105"
+            className="px-6 py-3 bg-white border border-gray-300 rounded-full text-gray-800 hover:bg-gray-100 transition dark:border-gray-600 dark:text-white dark:bg-gray-800 dark:hover:bg-gray-700 transform hover:scale-105"
           >
             About Me
           </a>

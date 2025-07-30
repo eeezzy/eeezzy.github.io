@@ -27,7 +27,7 @@ function Experience() {
         "Built a Python-based image preprocessing system to dewarp and segment 2,000+ high-resolution cuneiform tablet images, enabling accurate OCR training aligned with archaeological transliteration standards",
         "Developed a comprehensive archaeological digitization toolkit, automating handwritten text recognition (HTR) with TrOCR and PIL, and streamlining pottery drawing rasterization to generate high-resolution, model-ready training data"
       ],
-      github: "https://github.com/igychen/cuneiform-ocr"
+      github: "https://gitfront.io/r/eeeezzzz/m85CU8XmchtH/Portfolio/tree/FactGrid_Cuneiform/"
     },
     {
       company: "Berkeley URAP",
@@ -49,7 +49,7 @@ function Experience() {
         <h2 className="text-5xl font-bold mb-16 text-center">Experience</h2>
         <div className="space-y-8">
           {experiences.map((exp, index) => (
-            <div key={index} className="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 shadow-lg transition-all duration-300">
+            <div key={index} className="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 shadow-lg transition-all duration-300 transform hover:scale-105">
               <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
                 <div>
                   <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">

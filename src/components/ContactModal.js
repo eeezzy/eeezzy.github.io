@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 
 function ContactModal({ isOpen, onClose, darkMode = false }) {
   const [formData, setFormData] = useState({
@@ -22,6 +22,12 @@ function ContactModal({ isOpen, onClose, darkMode = false }) {
     });
   };
 
+  // 모달이 열려있을 때 스크롤 막기
+  useEffect(() => {
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [isOpen]);
+
   if (!isOpen) return null;
 
   return (
@@ -38,7 +44,7 @@ function ContactModal({ isOpen, onClose, darkMode = false }) {
           &times;
         </button>
         
-        <h2 className="text-3xl font-bold mb-6 text-center" style={{ color: darkMode ? '#ffffff' : '#1B3C53' }}>Get In Touch</h2>
+        <h2 className="text-3xl font-bold mb-6 text-center" style={{ color: darkMode ? '#ffffff' : '#1B3C53' }}>Always happy to connect!</h2>
         
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
