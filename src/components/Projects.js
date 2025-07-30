@@ -129,7 +129,7 @@ function Projects() {
     return () => {
       document.removeEventListener('keydown', handleKeyDown);
     };
-  }, [selected, projects.length]);
+  }, [selected, projects.length, cameFromAllProjects]);
 
   // 모든 프로젝트 모달
   const allProjectsModal = showAllProjects && (
