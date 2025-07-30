@@ -272,11 +272,11 @@ function Projects() {
     <>
       <FadeInSection>
         <section id="projects" className="py-20 px-4 max-w-6xl mx-auto text-center bg-white dark:bg-gray-900">
-          <div className="flex justify-between items-center mb-10">
-            <h2 className="text-5xl font-bold">Projects</h2>
+          <div className="relative mb-10">
+            <h2 className="text-5xl font-bold text-center">Projects</h2>
             <button
               onClick={() => setShowAllProjects(true)}
-              className="inline-flex items-center px-3 py-2 rounded-lg transition-colors duration-200 font-medium text-sm"
+              className="absolute right-0 top-1/2 transform -translate-y-1/2 inline-flex items-center px-3 py-2 rounded-lg transition-colors duration-200 font-medium text-sm"
               style={{
                 backgroundColor: '#1B3C53',
                 color: '#F9F3EF'

@@ -13,8 +13,27 @@
   }
 }
 
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  70% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.9);
+  }
+}
+
 .animate-fade-in {
   animation: fadeIn 0.8s ease-out;
+}
+
+.animate-fade-out {
+  animation: fadeOut 1.2s ease-out;
 }
 
 /* 스크롤 시 부드러운 애니메이션 */

@@ -1,6 +1,8 @@
+import { useState } from 'react';
 import FadeInSection from './FadeInSection';
 
 function Experience() {
+  const [showNotPublished, setShowNotPublished] = useState(false);
   const experiences = [
     {
       company: "LG AI Research",
@@ -44,8 +46,16 @@ function Experience() {
   ];
 
   return (
-    <FadeInSection>
-      <section id="experience" className="pt-14 pb-20 px-4 max-w-6xl mx-auto bg-white dark:bg-gray-900">
+    <>
+      {/* Not Published Yet 메시지 */}
+      {showNotPublished && (
+        <div className="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-50 bg-gray-800 bg-opacity-90 text-white px-4 py-2 rounded-lg shadow-lg animate-fade-out">
+          <p className="text-sm font-medium">Not Published Yet...</p>
+        </div>
+      )}
+      
+      <FadeInSection>
+        <section id="experience" className="pt-14 pb-20 px-4 max-w-6xl mx-auto bg-white dark:bg-gray-900">
         <h2 className="text-5xl font-bold mb-16 text-center">Experience</h2>
         <div className="space-y-8">
           {experiences.map((exp, index) => (
@@ -65,20 +75,10 @@ function Experience() {
                 <div className="mt-4 md:mt-0 flex items-start gap-2">
                   {exp.company === "LG AI Research" && (
                     <button
-                      className="inline-flex items-center px-4 py-3 rounded-lg transition-colors duration-200 text-sm font-medium"
-                      style={{
-                        backgroundColor: '#1B3C53',
-                        color: '#F9F3EF'
-                      }}
-                      onMouseEnter={(e) => {
-                        e.target.style.backgroundColor = '#456882';
-                      }}
-                      onMouseLeave={(e) => {
-                        e.target.style.backgroundColor = '#1B3C53';
-                      }}
+                      className="inline-flex items-center px-4 py-3 rounded-lg transition-colors duration-200 text-sm font-medium bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600"
                       onClick={() => {
-                        // TODO: Add actual technical report link
-                        console.log('Technical Report clicked');
+                        setShowNotPublished(true);
+                        setTimeout(() => setShowNotPublished(false), 1000);
                       }}
                     >
                       Technical Report
@@ -89,17 +89,7 @@ function Experience() {
                       href={exp.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center px-4 py-3 rounded-lg transition-colors duration-200 text-sm font-medium"
-                      style={{
-                        backgroundColor: '#1B3C53',
-                        color: '#F9F3EF'
-                      }}
-                      onMouseEnter={(e) => {
-                        e.target.style.backgroundColor = '#456882';
-                      }}
-                      onMouseLeave={(e) => {
-                        e.target.style.backgroundColor = '#1B3C53';
-                      }}
+                      className="inline-flex items-center px-4 py-3 rounded-lg transition-colors duration-200 text-sm font-medium bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600"
                     >
                       GitHub
                     </a>
@@ -140,6 +130,7 @@ function Experience() {
         </div>
       </section>
     </FadeInSection>
+    </>
   );
 }
 
