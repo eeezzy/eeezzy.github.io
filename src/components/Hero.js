@@ -49,8 +49,8 @@ function Hero({ visitorCardCompleted }) {
           {text}
           <span className="animate-pulse">|</span>
         </h1>
-        <p className="text-xl mt-4 max-w-xl text-gray-700 dark:text-gray-300 opacity-0 animate-fade-in" style={{ animationDelay: '1.5s', animationFillMode: 'forwards' }}>
-          Computer Science & Statistics student at UC Berkeley. <br />From software to vision models — I’m here to build and grow. 
+        <p className="text-xl mt-4 max-w-8xl text-gray-700 dark:text-gray-300 opacity-0 animate-fade-in" style={{ animationDelay: '1.5s', animationFillMode: 'forwards' }}>
+          Computer Science & Statistics student at UC Berkeley. <br />I am actively looking for <strong>part-time internships</strong> for Fall 2025 and <strong>full-time internships</strong> for Summer 2026! 
         </p>
         <div className="mt-8 flex gap-4 flex-wrap justify-center opacity-0 animate-fade-in" style={{ animationDelay: '2s', animationFillMode: 'forwards' }}>
           <a
