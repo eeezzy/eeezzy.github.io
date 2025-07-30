@@ -181,7 +181,7 @@ function ContactModal({ isOpen, onClose, darkMode = false }) {
               <div className="text-2xl mb-2" style={{ color: darkMode ? '#ffffff' : '#1B3C53' }}>
                 <i className="fab fa-linkedin"></i>
               </div>
-              <a href="https://linkedin.com/in/igychen" target="_blank" rel="noopener noreferrer" style={{ color: darkMode ? '#d1d5db' : '#456882' }} className="hover:underline">
+              <a href="https://www.linkedin.com/in/igy-chen" target="_blank" rel="noopener noreferrer" style={{ color: darkMode ? '#d1d5db' : '#456882' }} className="hover:underline">
                 LinkedIn
               </a>
             </div>
@@ -189,7 +189,7 @@ function ContactModal({ isOpen, onClose, darkMode = false }) {
               <div className="text-2xl mb-2" style={{ color: darkMode ? '#ffffff' : '#1B3C53' }}>
                 <i className="fab fa-github"></i>
               </div>
-              <a href="https://github.com/igychen" target="_blank" rel="noopener noreferrer" style={{ color: darkMode ? '#d1d5db' : '#456882' }} className="hover:underline">
+              <a href="https://github.com/eeezzy" target="_blank" rel="noopener noreferrer" style={{ color: darkMode ? '#d1d5db' : '#456882' }} className="hover:underline">
                 GitHub
               </a>
             </div>
