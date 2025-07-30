@@ -10,7 +10,7 @@ function ContactModal({ isOpen, onClose, darkMode = false }) {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    const mailtoLink = `mailto:igychen@berkeley.edu?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`)}`;
+    const mailtoLink = `mailto:igychen03@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`)}`;
     window.open(mailtoLink);
     onClose();
   };
@@ -173,8 +173,8 @@ function ContactModal({ isOpen, onClose, darkMode = false }) {
               <div className="text-2xl mb-2" style={{ color: darkMode ? '#ffffff' : '#1B3C53' }}>
                 <i className="fas fa-envelope"></i>
               </div>
-              <a href="mailto:igychen@berkeley.edu" style={{ color: darkMode ? '#d1d5db' : '#456882' }} className="hover:underline">
-                igychen@berkeley.edu
+              <a href="mailto:igychen03@gmail.com" style={{ color: darkMode ? '#d1d5db' : '#456882' }} className="hover:underline">
+                igychen03@gmail.com
               </a>
             </div>
             <div className="text-center">
