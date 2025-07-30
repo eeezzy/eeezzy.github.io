@@ -1,44 +1,45 @@
 import { useState, useEffect } from 'react';
 import FadeInSection from './FadeInSection';
-import profilePic from '../assets/profile.jpg'; // 예시 이미지
+import digitImg from '../assets/proj_digit.png'; 
 
 function Projects() {
   const projects = [
     {
-      title: "Spam Classifier",
-      description: "Built a logistic regression spam/ham classifier using feature engineering and ROC curves.",
+      title: "Digit/Language Classification Model",
+      description: "Built neural networks (MLP, RNN, CNN) for digit and language classification, achieving up to 98% accuracy.",
       detail: `
-        This project involved building a spam classifier using logistic regression. I engineered features from email text and evaluated the model using ROC curves.
+        Developed classification models for both image and text data using PyTorch and Scikit-learn.
 
-        The core idea was to identify whether a message is spam or ham based on linguistic and structural features. I used the presence of common spam keywords, punctuation ratios, capitalization patterns, and message lengths as features.
+        Trained a CNN on the MNIST dataset for digit recognition, achieving high accuracy through convolutional and pooling layers.
+        Built an RNN for language identification, processing variable-length words to classify among five languages.
+        Also implemented a logistic regression model for spam detection using custom text features and evaluated using ROC and AUC metrics.
 
-        The dataset consisted of thousands of real-world SMS messages. After preprocessing and splitting the data, I trained the logistic regression model and achieved a high AUC score. I also experimented with different feature combinations and cross-validation strategies.
+        Applied preprocessing, hyperparameter tuning, and model validation techniques across all tasks.
 
-        In addition to model training, I visualized performance metrics such as the ROC curve, confusion matrix, and feature importances. These helped me evaluate and interpret the model behavior.
-
-        To further validate generalization, I tested the classifier on a holdout set with unseen data. The model maintained consistent accuracy and recall, suggesting robustness.
-
-        🔍 Key skills: logistic regression, binary classification, feature engineering, text processing, model validation, Scikit-learn, Pandas, Matplotlib, and deployment-ready preprocessing pipelines.
+        🔍 Key skills: CNN, RNN, Logistic Regression, Text & Image Classification, Model Evaluation
       `,
-      tech: ["Python", "Scikit-learn", "Pandas"],
-      image: profilePic,
-      link: "https://github.com/igychen/spam-classifier"
+      tech: ["Python", "PyTorch", "Scikit-learn"],
+      image: digitImg,
+      link: "https://github.com/igychen/spam-classifier",
+      date: "11/2024 - 12/2024"
     },
     {
       title: "OCR Automation Tool",
-      description: "Extracted structured text from scanned documents using TrOCR and OpenCV preprocessing.",
+      description: "Built a logistic regression spam/ham classifier using feature engineering and ROC curves.",
       detail: "Automated the extraction of structured text from scanned documents using TrOCR and OpenCV for preprocessing. This tool streamlines document digitization and demonstrates my experience with computer vision and OCR.",
       tech: ["Python", "OpenCV", "Hugging Face"],
-      image: profilePic,
-      link: "https://github.com/igychen/ocr-automation"
+      image: digitImg,
+      link: "https://github.com/igychen/ocr-automation",
+      date: "2024"
     },
     {
       title: "Secure File Sharing",
       description: "Designed a stateless secure file sharing system in Golang using encryption and HMAC.",
       detail: "Developed a secure file sharing system in Go, utilizing encryption and HMAC for data integrity. The system is stateless and deployable on GCP, showing my skills in backend security and cloud deployment.",
       tech: ["Go", "Crypto", "GCP"],
-      image: profilePic,
-      link: "https://github.com/igychen/secure-file-sharing"
+      image: digitImg,
+      link: "https://github.com/igychen/secure-file-sharing",
+      date: "2024"
     }
   ];
 
@@ -59,32 +60,42 @@ function Projects() {
         &times;
       </button>
 
-      <div className="w-full max-w-5xl mx-auto px-6 py-20">
-        <img
-          src={projects[selected].image}
-          alt={projects[selected].title}
-          className="w-full h-64 object-cover object-top rounded-lg mb-6"
-        />
-        <h3 className="text-4xl font-bold mb-4">{projects[selected].title}</h3>
-        <p className="text-lg whitespace-pre-line mb-6">{projects[selected].detail}</p>
-        <div className="flex flex-wrap gap-2 mb-6">
-          {projects[selected].tech.map((t, j) => (
-            <span
-              key={j}
-              className="px-4 py-2 bg-gray-200 dark:bg-gray-700 text-sm font-medium rounded-full"
+      <div className="w-full max-w-6xl mx-auto px-6 py-20">
+        <h3 className="text-4xl font-bold mb-8 text-center">{projects[selected].title}</h3>
+        
+        <div className="flex flex-col lg:flex-row gap-8">
+          {/* 왼쪽: 이미지 */}
+          <div className="lg:w-1/2">
+            <img
+              src={projects[selected].image}
+              alt={projects[selected].title}
+              className="w-full max-h-[500px] object-contain rounded-lg"
+            />
+          </div>
+          
+          {/* 오른쪽: 텍스트 내용 */}
+          <div className="lg:w-1/2">
+            <p className="text-lg whitespace-pre-line mb-6">{projects[selected].detail}</p>
+            <div className="flex flex-wrap gap-2 mb-6">
+              {projects[selected].tech.map((t, j) => (
+                <span
+                  key={j}
+                  className="px-4 py-2 bg-gray-200 dark:bg-gray-700 text-sm font-medium rounded-full"
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
+            <a
+              href={projects[selected].link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mt-2 px-6 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 transition"
             >
-              {t}
-            </span>
-          ))}
+              View on GitHub
+            </a>
+          </div>
         </div>
-        <a
-          href={projects[selected].link}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block mt-2 px-6 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 transition"
-        >
-          View on GitHub
-        </a>
       </div>
     </div>
   );
@@ -93,25 +104,33 @@ function Projects() {
     <>
       <FadeInSection>
         <section id="projects" className="py-20 px-4 max-w-6xl mx-auto text-center bg-white dark:bg-gray-900">
-          <h2 className="text-3xl font-bold mb-10">Projects</h2>
+          <h2 className="text-5xl font-bold mb-10">Projects</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {projects.map((p, i) => (
               <button
                 key={i}
                 onClick={() => setSelected(i)}
-                className="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white rounded-xl shadow-md p-6 transition-transform duration-300 hover:scale-105 hover:shadow-xl block text-left w-full focus:outline-none"
+                className="bg-white dark:bg-gray-800 rounded-xl shadow-md transition-transform duration-300 block w-full focus:outline-none group overflow-hidden"
               >
-                <h3 className="text-xl font-semibold mb-2">{p.title}</h3>
-                <p className="text-gray-600 dark:text-gray-300 mb-4">{p.description}</p>
-                <div className="flex flex-wrap justify-center gap-2 text-sm">
-                  {p.tech.map((t, j) => (
-                    <span
-                      key={j}
-                      className="px-4 py-2 bg-gray-200 dark:bg-gray-600 text-gray-800 dark:text-white rounded-full text-sm font-medium"
-                    >
-                      {t}
-                    </span>
-                  ))}
+                <div className="relative w-full aspect-[4/3] overflow-hidden">
+                  <img
+                    src={p.image}
+                    alt={p.title}
+                    className="w-full h-full object-cover object-center rounded-t-xl"
+                  />
+                  <div className="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <p className="text-sm text-white bg-black bg-opacity-50 px-2 py-1 rounded">
+                      💡 Click for details
+                    </p>
+                  </div>
+                </div>
+                <div className="p-4">
+                  <h3 className="text-lg font-semibold text-gray-800 dark:text-white text-center mb-2">
+                    {p.title}
+                  </h3>
+                  <p className="text-sm text-gray-500 dark:text-gray-400 text-center">
+                    {p.date}
+                  </p>
                 </div>
               </button>
             ))}
