@@ -59,7 +59,7 @@ function App() {
           e.target.style.borderColor = darkMode ? '#ffffff' : '#456882';
         }}
       >
-        📧 Connect w/ ME!
+        📧 Contact
       </button>
       <Hero visitorCardCompleted={visitorCardCompleted} />
       <About />

@@ -12,8 +12,8 @@ function Experience() {
       description: "Developed LG's first multimodal model, EXAONE 4.0 VL",
       skills: ["Vision-Language Models", "Computer Vision", "Python", "OpenCV", "Docker", "GCP", "Pillow", "Transformers", "Selenium", "Flask"],
       highlights: [
-        "Improved multiple benchmark performance by ~5% for the Exaone VL model by tuning inference parameters (e.g., max tokens) and experimenting with prompt formats.",
-        "Automated an image crawling/postprocessing pipeline using Python, Selenium, OpenCV, and Transformers, reducing manual work by 10+ hrs/week and accelerating dataset curation for Exaone VL",
+        "Increased multiple benchmark performance by ~5% for EXAONE VL model by tuning inference parameters (e.g., max tokens) and experimenting with prompt formats",
+        "Developed an image crawling/postprocessing pipeline using Selenium, OpenCV, and Transformers, reducing manual work by 10+ hrs/week and accelerating dataset curation for EXAONE VL",
         "Reduced manual image comparison work by 40% by developing a web-based evaluation tool using Flask, HTML, Pillow, and ImageHash",
         "Optimized CI/CD/CT training pipeline for computer vision by labeling, classifying, and enriching 5,000+ scanned documents"
       ]
@@ -106,7 +106,7 @@ function Experience() {
                 <ul className="space-y-2">
                   {exp.highlights.map((highlight, idx) => (
                     <li key={idx} className="flex items-start">
-                      <span className="text-gray-600 dark:text-gray-400 mr-2 mt-1">•</span>
+                      <span className="text-gray-600 dark:text-gray-400 mr-2">•</span>
                       <span className="text-gray-700 dark:text-gray-300">{highlight}</span>
                     </li>
                   ))}

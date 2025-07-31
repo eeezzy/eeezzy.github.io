@@ -19,7 +19,7 @@ function About() {
             I’ve always loved creating things—first it was miniatures 🧸, then food 🍳, and now, it’s software 💻. <br />
             I’m a senior at UC Berkeley, double majoring in Computer Science and Statistics.<br /> 
             Each day, I am amazed how much AI helps bring ideas to life.<br />
-            Lately, I’ve been diving deeper into Vision-Language Models (VLM) and Action-centric AI (VLA) 🤖.<br />
+            Lately, I’ve been diving deeper into Vision-Language Models (VLM) and Action (VLA) 🤖.<br />
             <br />
             I love music 🎶, especially musicals and classical. I LOVE learning instruments.
           </p>
