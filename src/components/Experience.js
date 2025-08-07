@@ -6,7 +6,7 @@ function Experience() {
   const experiences = [
     {
       company: "LG AI Research",
-      position: "Computer Vision Data Engineer Intern",
+      position: "Computer Vision AI Engineer Intern",
       period: "May 2025 - Aug 2025",
       location: "",
       description: "Developed LG's first multimodal model, EXAONE 4.0 VL",
