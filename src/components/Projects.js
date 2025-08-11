@@ -105,22 +105,30 @@ function Projects() {
       date: "02/2025 - 04/2025"
      },
      {
-       title: "OCR Inspection Tool",
-       summary: "A web-based application for viewing and annotating OCR results from images",
-       detail: 
-         `I developed a web-based application for viewing and annotating OCR (Optical Character Recognition) results from images. This project was built to help researchers and developers efficiently review and validate OCR outputs.
-
-         The application features a Flask backend that serves OCR data and a responsive frontend built with HTML, CSS, and JavaScript. Users can upload images with corresponding JSON files containing OCR annotations and view them in an interactive interface.
-
-         The system supports a structured file organization where images and their OCR results are stored in tabbed folders. Each annotation includes bounding box coordinates, OCR text, and accuracy metrics. The application also provides tools for annotating and editing OCR results, with all changes automatically saved to a notes folder.
-
-         🔍 Key skills: Web Development, OCR Processing, Data Visualization, File Management, User Interface Design
-       `,
-       tech: ["Python", "Flask", "JavaScript", "HTML", "CSS"],
-       thumbnail: ocrGumsooLogo,
-       link: "https://github.com/eeezzy/ocr_gumsoo_site",
-       date: "05/2025 - 08/2025"
-     }
+      title: "OCR Inspection Tool",
+      summary: "A web-based application for viewing and annotating OCR results from images",
+      detail: 
+        `I developed a web-based application for viewing and annotating OCR (Optical Character Recognition) results from images with bounding box annotations. This project was built to help engineers efficiently review and validate OCR results across multiple projects.
+        
+        The application features a Flask backend that serves OCR data and a responsive frontend built with HTML, CSS, and JavaScript. The system supports a multi-tab structure (P1, P2, P3, P4) for organizing different projects, where users can browse through images and their corresponding OCR results.
+        
+        Key features include:
+        - Interactive image viewer with bounding box highlighting
+        - OCR text display for each annotation with accuracy metrics
+        - Note-taking system for both individual annotations and whole images
+        - Real-time synchronization of notes to server
+        - Zoom functionality for detailed annotation review
+        - State persistence to maintain user position across sessions
+        - Support for Korean text and special characters in filenames
+        
+        The application automatically loads and displays OCR results, allowing users to add notes that are saved to a \`notes/\` folder.
+        
+        🔍 Key skills: Web Development, OCR Processing, Data Visualization, File Management, User Interface Design, Flask Backend, JavaScript Frontend, Real-time Data Synchronization`,
+      tech: ["Python", "Flask", "JavaScript", "HTML", "CSS"],
+      thumbnail: ocrGumsooLogo,
+      link: "https://github.com/eeezzy/ocr_gumsoo_site",
+      date: "05/2025 - 08/2025"
+    }
   ];
 
   // 날짜를 파싱하여 정렬하는 함수
