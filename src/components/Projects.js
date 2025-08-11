@@ -5,6 +5,7 @@ import spamImg from '../assets/proj_spam.png';
 import pacmanImg from '../assets/pacman-logo.png';
 import projDigitLogo from '../assets/proj_digit_logo.jpg';
 import projEncLogo from '../assets/proj_enc_logo.jpg';
+import ocrGumsooLogo from '../assets/ocr_gumsoo_logo.png';
 
 function Projects() {
   const projectsData = [
@@ -88,7 +89,7 @@ function Projects() {
     },
     {
       title: "Encrypted File Sharing System",
-      summary: "A suite of foundational AI techniques to play Pac-Man",
+      summary: "A secure, Git-like file sharing system with cryptographic access control",
       detail: 
         `In this project, I implemented a secure, Git-like file sharing system from scratch in Go, focusing on confidentiality, integrity, and access control.
 
@@ -102,7 +103,24 @@ function Projects() {
       thumbnail: projEncLogo,
       link: "",
       date: "02/2025 - 04/2025"
-    }
+     },
+     {
+       title: "OCR Inspection Tool",
+       summary: "A web-based application for viewing and annotating OCR results from images",
+       detail: 
+         `I developed a web-based application for viewing and annotating OCR (Optical Character Recognition) results from images. This project was built to help researchers and developers efficiently review and validate OCR outputs.
+
+         The application features a Flask backend that serves OCR data and a responsive frontend built with HTML, CSS, and JavaScript. Users can upload images with corresponding JSON files containing OCR annotations and view them in an interactive interface.
+
+         The system supports a structured file organization where images and their OCR results are stored in tabbed folders. Each annotation includes bounding box coordinates, OCR text, and accuracy metrics. The application also provides tools for annotating and editing OCR results, with all changes automatically saved to a notes folder.
+
+         🔍 Key skills: Web Development, OCR Processing, Data Visualization, File Management, User Interface Design
+       `,
+       tech: ["Python", "Flask", "JavaScript", "HTML", "CSS"],
+       thumbnail: ocrGumsooLogo,
+       link: "https://github.com/eeezzy/ocr_gumsoo_site",
+       date: "05/2025 - 08/2025"
+     }
   ];
 
   // 날짜를 파싱하여 정렬하는 함수
