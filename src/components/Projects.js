@@ -126,7 +126,7 @@ function Projects() {
         🔍 Key skills: Web Development, OCR Processing, Data Visualization, File Management, User Interface Design, Flask Backend, JavaScript Frontend, Real-time Data Synchronization`,
       tech: ["Python", "Flask", "JavaScript", "HTML", "CSS"],
       thumbnail: ocrGumsooLogo,
-      link: "https://github.com/eeezzy/ocr_gumsoo_site",
+      link: "https://gitfront.io/r/eeeezzzz/DtZ3oMTcXTQ2/ocr_inspection_tool/",
       date: "05/2025 - 08/2025"
     }
   ];
