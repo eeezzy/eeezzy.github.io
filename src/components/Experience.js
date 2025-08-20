@@ -2,7 +2,7 @@ import { useState } from 'react';
 import FadeInSection from './FadeInSection';
 
 function Experience() {
-  const [showNotPublished, setShowNotPublished] = useState(false);
+
   const experiences = [
     {
       company: "LG AI Research",
@@ -47,12 +47,7 @@ function Experience() {
 
   return (
     <>
-      {/* Not Published Yet 메시지 */}
-      {showNotPublished && (
-        <div className="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-50 bg-gray-800 bg-opacity-90 text-white px-4 py-2 rounded-lg shadow-lg animate-fade-out">
-          <p className="text-sm font-medium">Not Published Yet...</p>
-        </div>
-      )}
+
       
       <FadeInSection>
         <section id="experience" className="pt-14 pb-20 px-4 max-w-6xl mx-auto bg-white dark:bg-gray-900">
@@ -74,15 +69,14 @@ function Experience() {
                 </div>
                 <div className="mt-4 md:mt-0 flex items-start gap-2">
                   {exp.company === "LG AI Research" && (
-                    <button
+                    <a
+                      href="https://www.youtube.com/watch?v=EGzIMo4AizA&t=1323s"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="inline-flex items-center px-4 py-3 rounded-lg transition-colors duration-200 text-sm font-medium bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600"
-                      onClick={() => {
-                        setShowNotPublished(true);
-                        setTimeout(() => setShowNotPublished(false), 1000);
-                      }}
                     >
-                      Technical Report
-                    </button>
+                      LG AI Talk Concert Video
+                    </a>
                   )}
                   {exp.github && (
                     <a
