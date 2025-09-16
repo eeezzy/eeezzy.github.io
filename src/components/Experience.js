@@ -12,7 +12,7 @@ function Experience() {
       description: "Developed LG's first multimodal model, EXAONE 4.0 VL",
       skills: ["Vision-Language Models", "Computer Vision", "Python", "OpenCV", "Docker", "GCP", "Pillow", "Transformers", "Selenium", "Flask"],
       highlights: [
-        "Increased multiple benchmark performance by ~5% for EXAONE VL model by tuning inference parameters (e.g., max tokens) and experimenting with prompt formats",
+        "Increased benchmark performance by ~5% for EXAONE VL model by tuning inference parameters and prompt engineering",
         "Developed an image crawling/postprocessing pipeline using Selenium, OpenCV, and Transformers, reducing manual work by 10+ hrs/week and accelerating dataset curation for EXAONE VL",
         "Reduced manual image comparison work by 40% by developing a web-based evaluation tool using Flask, HTML, Pillow, and ImageHash",
         "Optimized CI/CD/CT training pipeline for computer vision by labeling, classifying, and enriching 5,000+ scanned documents"

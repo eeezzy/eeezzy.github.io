@@ -6,6 +6,7 @@ import pacmanImg from '../assets/pacman-logo.png';
 import projDigitLogo from '../assets/proj_digit_logo.jpg';
 import projEncLogo from '../assets/proj_enc_logo.jpg';
 import ocrGumsooLogo from '../assets/ocr_gumsoo_logo.png';
+import gesturePong from '../assets/gesture_pong.png';
 
 function Projects() {
   const projectsData = [
@@ -128,6 +129,23 @@ function Projects() {
       thumbnail: ocrGumsooLogo,
       link: "https://gitfront.io/r/eeeezzzz/DtZ3oMTcXTQ2/ocr_inspection_tool/",
       date: "05/2025 - 08/2025"
+    },
+    {
+      title: "GesturePong",
+      summary: "A game that uses gesture recognition to play traditional pong game",
+      detail: 
+        `Developed a Pong-inspired game using MediaPipe, OpenCV, and PyGame, where hand gestures control gameplay. 
+
+        Implemented gesture mapping (PALM = pause, PEACE = theme switch, FIST = slow-motion) and paddle movement via hand tracking. 
+
+        Added collision detection, score scaling, power-up effects, and an AR mode overlaying the game on live camera feed.
+
+        🔍 Key skills: Real-time CV, gesture recognition, 2D game physics, AR overlay
+      `,
+      tech: ["Python", "PyGame", "MediaPipe", "OpenCV"],
+      thumbnail: gesturePong,
+      link: "https://github.com/eeezzy/GesturePong",
+      date: "08/2025 - 09/2025"
     }
   ];
 
