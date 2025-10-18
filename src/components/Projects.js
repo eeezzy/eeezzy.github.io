@@ -265,8 +265,11 @@ function Projects() {
                 <h3 className="text-lg font-semibold text-gray-800 dark:text-white text-center mb-2">
                   {p.title}
                 </h3>
-                <p className="text-sm text-gray-500 dark:text-gray-400 text-center">
+                <p className="text-sm text-gray-500 dark:text-gray-400 text-center mb-2">
                   {p.date}
+                </p>
+                <p className="text-xs text-gray-600 dark:text-gray-300 text-center leading-relaxed line-clamp-2">
+                  {p.summary}
                 </p>
               </div>
             </button>
@@ -475,8 +478,11 @@ function Projects() {
                       <h3 className="text-lg font-semibold text-gray-800 dark:text-white text-center mb-2">
                         {p.title}
                       </h3>
-                      <p className="text-sm text-gray-500 dark:text-gray-400 text-center">
+                      <p className="text-sm text-gray-500 dark:text-gray-400 text-center mb-2">
                         {p.date}
+                      </p>
+                      <p className="text-xs text-gray-600 dark:text-gray-300 text-center leading-relaxed line-clamp-2">
+                        {p.summary}
                       </p>
                     </div>
                   </button>
