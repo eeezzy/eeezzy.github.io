@@ -7,6 +7,7 @@ import projDigitLogo from '../assets/proj_digit_logo.jpg';
 import projEncLogo from '../assets/proj_enc_logo.jpg';
 import ocrGumsooLogo from '../assets/ocr_gumsoo_logo.png';
 import gesturePong from '../assets/gesture_pong.png';
+import spaceMyPdfLogo from '../assets/spacemypdf_logo.png';
 
 function Projects() {
   const projectsData = [
@@ -146,6 +147,23 @@ function Projects() {
       thumbnail: gesturePong,
       link: "https://github.com/eeezzy/GesturePong",
       date: "08/2025 - 09/2025"
+    },
+    {
+      title: "SpaceMyPDF",
+      summary: "A Jupyter Notebook tool that adds note-taking space beside any PDF",
+      detail: 
+        `SpaceMyPDF is a custom Jupyter Notebook utility I built to create writable space next to any PDF. 
+        It was inspired by an existing web app (https://www.spacemypdf.com/). The website suddently required login, so I decided to make a lightweight, open alternative.
+    
+        The notebook automatically processes a given PDF, generating a new version with a customizable note section beside each page. This makes it ideal for academic reading, digital annotation, 
+        or lecture note-taking workflows.
+    
+        🧩 Key skills: PDF & Image Processing
+        `,
+      tech: ["Python", "pdf2image", "img2pdf", "ipywidgets", "Jupyter Notebook"],
+      thumbnail: spaceMyPdfLogo,
+      link: "https://github.com/eeezzy/SpaceMyPdf",
+      date: "10/2025"
     }
   ];
 
