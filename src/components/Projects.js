@@ -8,6 +8,7 @@ import projEncLogo from '../assets/proj_enc_logo.jpg';
 import ocrGumsooLogo from '../assets/ocr_gumsoo_logo.png';
 import gesturePong from '../assets/gesture_pong.png';
 import spaceMyPdfLogo from '../assets/spacemypdf_logo.png';
+import goStopLogo from '../assets/gostop_logo.png';
 
 function Projects() {
   const projectsData = [
@@ -164,7 +165,24 @@ function Projects() {
       thumbnail: spaceMyPdfLogo,
       link: "https://github.com/eeezzy/SpaceMyPdf",
       date: "10/2025"
-    }
+    }, 
+    {
+      title: "GoStop Score Calculator",
+      summary: "A web application for calculating and tracking scores in GoStop card game",
+      detail: 
+        `I often play Korean traditional card game GoStop with my friends, but I couldn't find a web app or AppStore app to help calculate game scores - only Android apps existed. So I built my own.
+    
+        This is a React-based web application that helps players track scores throughout multiple rounds of GoStop. The app handles player management, round-by-round score input, special rules like "Nagari" (no points win), and automatically calculates final settlements.
+    
+        Features include support for 2-4 players, automatic participant tracking, gwang count tracking, first bul player selection, and a comprehensive game results screen with detailed statistics. The interface is bilingual (Korean/English).
+    
+        🔍 Key skills: React, State Management, UI/UX Design, Responsive Layout
+      `,
+      tech: ["React", "JavaScript", "CSS", "Vite"],
+      thumbnail: goStopLogo,
+      link: "https://gostopcalculator.netlify.app/",
+      date: "09/2025 - 10/2025"
+    },
   ];
 
   // 날짜를 파싱하여 정렬하는 함수
