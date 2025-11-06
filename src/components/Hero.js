@@ -35,7 +35,6 @@ function Hero({ visitorCardCompleted }) {
 
   return (
     <section className="min-h-screen flex flex-col justify-center items-center bg-white dark:bg-gray-900 px-6 text-center relative overflow-hidden">
-      {/* SplashCursor 컴포넌트 - Hero 섹션에만 제한 */}
       <div className="absolute inset-0">
         <SplashCursor />
       </div>
@@ -50,7 +49,7 @@ function Hero({ visitorCardCompleted }) {
           <span className="animate-pulse">|</span>
         </h1>
         <p className="text-xl mt-4 max-w-8xl text-gray-700 dark:text-gray-300 opacity-0 animate-fade-in" style={{ animationDelay: '1.5s', animationFillMode: 'forwards' }}>
-          Computer Science & Statistics student at UC Berkeley. <br />I am actively looking for <strong>part-time internships</strong> for Fall 2025 and <strong>full-time internships</strong> for Summer 2026! 
+          Computer Science & Statistics student at UC Berkeley. <br />I am actively looking for <strong>full-time internships/research opportunity</strong> for Summer 2026! 
         </p>
         <div className="mt-8 flex gap-4 flex-wrap justify-center opacity-0 animate-fade-in" style={{ animationDelay: '2s', animationFillMode: 'forwards' }}>
           <a
