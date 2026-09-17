@@ -9,6 +9,9 @@ import ocrGumsooLogo from '../assets/ocr_gumsoo_logo.png';
 import gesturePong from '../assets/gesture_pong.png';
 import spaceMyPdfLogo from '../assets/spacemypdf_logo.png';
 import goStopLogo from '../assets/gostop_logo.png';
+import renaultImg from '../assets/proj_renault.png';
+import routemindImg from '../assets/proj_routemind.png';
+import aerrImg from '../assets/proj_aerr.png';
 
 function Projects() {
   const projectsData = [
@@ -20,7 +23,7 @@ function Projects() {
         
         I trained a convolutional neural network (CNN) on the MNIST dataset for digit recognition. Using matplotlib and GUI, I was able to visualize how convolution and pooling layers helped achieve high accuracy.
         
-        I also built a recurrent neural network (RNN) to classify 5 languages(English, Spanish, Finnish, Dutch, Polish), based on character-level input. The model was able to handle variable-lengthed words and identify the languages effectively.
+        I also built a recurrent neural network (RNN) to classify 5 languages(English, Spanish, Finnish, Dutch, Polish), based on character-level input. The model was able to handle variable-length words and identify the languages effectively.
 
         Throughout the project, I learned how to use machine learning tools, as well as how to apply them to real-world problems.
 
@@ -28,7 +31,7 @@ function Projects() {
       `,
       tech: ["Python", "PyTorch", "Scikit-learn"],
       thumbnail: projDigitLogo,
-      link: "https://gitfront.io/r/eeeezzzz/m85CU8XmchtH/Portfolio/tree/Digit_Language_Classification/",
+      github_link: "https://gitfront.io/r/eeeezzzz/m85CU8XmchtH/Portfolio/tree/Digit_Language_Classification/",
       date: "11/2024 - 12/2024"
     },
     {
@@ -47,7 +50,7 @@ function Projects() {
       `,
       tech: ["Java"],
       thumbnail: gitImg,
-      link: "https://gitfront.io/r/eeeezzzz/m85CU8XmchtH/Portfolio/tree/Gitlet/",
+      github_link: "https://gitfront.io/r/eeeezzzz/m85CU8XmchtH/Portfolio/tree/Gitlet/",
       date: "07/2023"
     },
     {
@@ -66,7 +69,7 @@ function Projects() {
       `,
       tech: ["Python", "Scikit-learn", "Pandas", "Numpy", "Matplotlib"],
       thumbnail: spamImg,
-      link: "https://gitfront.io/r/eeeezzzz/m85CU8XmchtH/Portfolio/blob/Spam_Ham_Classifier.ipynb",
+      github_link: "https://gitfront.io/r/eeeezzzz/m85CU8XmchtH/Portfolio/blob/Spam_Ham_Classifier.ipynb",
       date: "11/2023"
     },
     {
@@ -81,13 +84,13 @@ function Projects() {
         
         In addition, I implemented value iteration and Q-learning to help Pacman learn optimal policies through interaction. 
         
-        Last but not least, I implemented forward algorithm and particle filtering to allow Pacman to track hiddeen ghosts based on noisy distance observations with probabilistic inference using Bayes Nets and Hidden Markov Models. 
+        Last but not least, I implemented forward algorithm and particle filtering to allow Pacman to track hidden ghosts based on noisy distance observations with probabilistic inference using Bayes Nets and Hidden Markov Models. 
       
         🔍 Key skills: Search Algorithms, Adversarial Agents, Reinforcement Learning, Value Functions, Probabilistic Inference, Markov Decision Processes
       `,
       tech: ["Python"],
       thumbnail: pacmanImg,
-      link: "https://gitfront.io/r/eeeezzzz/m85CU8XmchtH/Portfolio/tree/Pacman/",
+      github_link: "https://gitfront.io/r/eeeezzzz/m85CU8XmchtH/Portfolio/tree/Pacman/",
       date: "09/2024 - 12/2024"
     },
     {
@@ -98,13 +101,13 @@ function Projects() {
 
         The system allows users to store files securely, share them with others via cryptographic invitations, and revoke access when needed. I implemented core cryptographic primitives including symmetric encryption (AES), asymmetric encryption (RSA), HMAC-based authentication, digital signatures, and Argon2 password-based key derivation.
 
-        To maintain statelessness, all user and file metadata was stored client-side using UUIDs and serialized securely. I also designed a revocation mechanism that ensures removed users can no longer read updated files—even if they had access before.
+        To maintain statelessness, all user and file metadata was stored client-side using UUIDs and serialized securely. I also designed a revocation mechanism that ensures removed users can no longer read updated files, even if they had access before.
 
         🔍 Key skills: Secure System Design, Access Control, Cryptography (AES, RSA, HMAC), Key Management, Revocation, File Sharing Protocols
       `,
       tech: ["Go", "JSON"],
       thumbnail: projEncLogo,
-      link: "",
+      note: "Private repo (course project)",
       date: "02/2025 - 04/2025"
      },
      {
@@ -129,7 +132,7 @@ function Projects() {
         🔍 Key skills: Web Development, OCR Processing, Data Visualization, File Management, User Interface Design, Flask Backend, JavaScript Frontend, Real-time Data Synchronization`,
       tech: ["Python", "Flask", "JavaScript", "HTML", "CSS"],
       thumbnail: ocrGumsooLogo,
-      link: "https://gitfront.io/r/eeeezzzz/DtZ3oMTcXTQ2/ocr_inspection_tool/",
+      github_link: "https://gitfront.io/r/eeeezzzz/DtZ3oMTcXTQ2/ocr_inspection_tool/",
       date: "05/2025 - 08/2025"
     },
     {
@@ -146,7 +149,7 @@ function Projects() {
       `,
       tech: ["Python", "PyGame", "MediaPipe", "OpenCV"],
       thumbnail: gesturePong,
-      link: "https://github.com/eeezzy/GesturePong",
+      github_link: "https://github.com/eeezzy/GesturePong",
       date: "08/2025 - 09/2025"
     },
     {
@@ -154,7 +157,7 @@ function Projects() {
       summary: "A Jupyter Notebook tool that adds note-taking space beside any PDF",
       detail: 
         `SpaceMyPDF is a custom Jupyter Notebook utility I built to create writable space next to any PDF. 
-        It was inspired by an existing web app (https://www.spacemypdf.com/). The website suddently required login, so I decided to make a lightweight, open alternative.
+        It was inspired by an existing web app (https://www.spacemypdf.com/). The website suddenly required login, so I decided to make a lightweight, open alternative.
     
         The notebook automatically processes a given PDF, generating a new version with a customizable note section beside each page. This makes it ideal for academic reading, digital annotation, 
         or lecture note-taking workflows.
@@ -163,7 +166,7 @@ function Projects() {
         `,
       tech: ["Python", "pdf2image", "img2pdf", "ipywidgets", "Jupyter Notebook"],
       thumbnail: spaceMyPdfLogo,
-      link: "https://github.com/eeezzy/SpaceMyPdf",
+      github_link: "https://github.com/eeezzy/SpaceMyPdf",
       date: "10/2025"
     }, 
     {
@@ -180,8 +183,56 @@ function Projects() {
       `,
       tech: ["React", "JavaScript", "CSS", "Vite"],
       thumbnail: goStopLogo,
-      link: "https://gostopcalculator.netlify.app/",
+      demo_link: "https://gostopcalculator.netlify.app/",
       date: "09/2025 - 10/2025"
+    },
+    {
+      title: "Renault Filante: RAG & LLM Evaluation System",
+      summary: "A production-style RAG chatbot over our car's 284-page owner's manual, evaluated with an LLM-as-judge.",
+      detail:
+        `While driving with our dog, my family stopped at a supermarket. However, our car alarms by default whenever it detects a pet or moving object left inside, even with the AC and engine running. When even ChatGPT, Claude, and the car's own voice assistant couldn't answer questions specific to our model, I built a trilingual RAG chatbot over the car's 284-page owner's manual.
+
+        I chunked the manual by its own table-of-contents structure rather than fixed-size windows, retrieve with hybrid dense + sparse search in Qdrant (self-hosted BGE-M3 embeddings, RRF fusion), and generate answers with Claude using forced tool-call citations. Out-of-domain questions are rejected via a calibrated similarity threshold, and multi-turn follow-ups are condensed into standalone queries with Claude Haiku before retrieval.
+
+        On a 40-question golden set judged by an LLM-as-judge: Recall@5 of 0.90 (MRR 0.775), faithfulness 4.9/5, relevancy 4.95/5.
+
+        🔍 Key skills: RAG, Hybrid Retrieval, LLM-as-Judge Evaluation, Prompt Engineering, Vector Databases, FastAPI, React/TypeScript
+      `,
+      tech: ["Python", "FastAPI", "React", "TypeScript", "Qdrant", "Claude API", "BGE-M3", "LLM-as-judge"],
+      thumbnail: renaultImg,
+      github_link: "https://github.com/eeezzy/filante-rag-chatbot",
+      demo_link: "https://filante-chatbot.netlify.app/",
+      date: "07/2026 - 08/2026"
+    },
+    {
+      title: "RouteMind AI: LLM Routing Optimization",
+      summary: "A two-stage stochastic MILP router that assigns each prompt to the optimal LLM under cost and quality constraints.",
+      detail: 
+        `RouteMind AI is an independent research project imagining an LLM routing company serving coding, tutoring, and knowledge-domain customers. Instead of sending every prompt to the same model, the platform dynamically routes each one to the LLM that best balances API cost against response quality.
+
+        I modeled this as a two-stage stochastic optimization problem, solved as a mixed-integer linear program (MILP) in Pyomo with the HiGHS solver. Stage 1 selects a pool of K models before any prompt is observed; stage 2 routes each incoming prompt to the best model within that pool. I used Sample Average Approximation over 240 prompts across 4 benchmarks (AIME, GPQA, LiveCodeBench, MMLU-Pro) and 33 candidate models to approximate the expected cost and correctness.
+
+        Key findings: a pool of just 6 models reaches the same score as routing over all 33 (0.983), with strong diminishing returns beyond that point. Widening the pool to K=10 keeps the same score while cutting cost per prompt by 70% (from $0.00741 to $0.00224). Adding a budget cap further reduces cost by 37% for only a 0.4% score penalty, making it a strong candidate for cost-sensitive deployments.
+      `,
+      tech: ["Pyomo", "MILP", "Stochastic Optimization", "HiGHS Solver", "Python", "pandas"],
+      thumbnail: routemindImg,
+      github_link: "https://github.com/ichen22/RouteMind_AI",
+      date: "04/2026 - 05/2026"
+    },
+    {
+      title: "Autonomous Emergency Response Robot",
+      summary: "A dual-robot ROS 2 system combining a TurtleBot3 and a UR7e arm to autonomously map, detect, and deliver hazard-mitigation blocks.",
+      detail: 
+        `Our team of four set out to demonstrate an end-to-end emergency-response workflow by combining two robots instead of one: a TurtleBot3 that explores and maps an unknown space, and a UR7e robotic arm that prepares supplies for delivery. As the TurtleBot autonomously surveys the environment and locates colored hazard cones, the UR7e arm loads the matching colored block onto it, so the TurtleBot can carry the block over and neutralize each hazard in turn.
+
+        My focus was the perception and manipulation pipeline on the UR7e side. I built a real-time 3D computer-vision system that takes in depth-camera point clouds and applies spatial filtering and clustering to figure out where each colored block actually is in the arm's workspace. From there, I implemented the full closed-loop pick-and-place behavior: ArUco markers give the arm a precise pose estimate for where to set each block down, inverse kinematics translates that into the joint movements needed to get there, and ROS 2 message passing keeps the arm in sync with the TurtleBot so the two platforms can hand off objects smoothly.
+
+        On the mobile robot side, the team paired SLAM Toolbox and Nav2 with a custom frontier-exploration mapper that clusters unmapped regions and ranks them by size, mass, and distance to decide where to explore next, plus an HSV-based color detector fused with LiDAR readings for reliable hazard localization even when lighting was inconsistent. Put together, the system ran the whole sequence autonomously: mapping the room, spotting all three hazard colors, and delivering the right block to the right hazard, one after another, without any manual intervention.
+      `,
+      tech: ["ROS 2", "Point Cloud Processing", "ArUco", "Inverse Kinematics", "SLAM", "Nav2", "OpenCV"],
+      thumbnail: aerrImg,
+      demo_link: "https://aerr-report.netlify.app/",
+      date: "03/2026 - 05/2026"
     },
   ];
 
@@ -304,9 +355,16 @@ function Projects() {
                 <p className="text-sm text-gray-500 dark:text-gray-400 text-center mb-2">
                   {p.date}
                 </p>
-                <p className="text-xs text-gray-600 dark:text-gray-300 text-center leading-relaxed line-clamp-2">
-                  {p.summary}
-                </p>
+                <div className="flex flex-wrap justify-center gap-1.5">
+                  {p.tech.map((t, idx) => (
+                    <span
+                      key={idx}
+                      className="px-2 py-0.5 bg-gray-200 dark:bg-gray-600 text-gray-800 dark:text-white rounded-full text-xs font-medium"
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
               </div>
             </button>
           ))}
@@ -376,20 +434,42 @@ function Projects() {
               {projects[selected].summary}
             </p>
             
-            {/* GitHub 링크 버튼 */}
-            <div className="flex items-center gap-4">
-              <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Links</span>
-              <a
-                href={projects[selected].link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-8 h-8 bg-black rounded-full flex items-center justify-center hover:bg-gray-800 transition-colors"
-              >
-                <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                </svg>
-              </a>
-            </div>
+            {/* 링크 버튼: GitHub, Demo */}
+            {(projects[selected].github_link || projects[selected].demo_link) && (
+              <div className="flex items-center gap-4">
+                <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Links</span>
+                {projects[selected].github_link && (
+                  <a
+                    href={projects[selected].github_link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                    className="w-8 h-8 bg-black rounded-full flex items-center justify-center hover:bg-gray-800 transition-colors"
+                  >
+                    <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                  </a>
+                )}
+                {projects[selected].demo_link && (
+                  <a
+                    href={projects[selected].demo_link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Demo"
+                    className="w-8 h-8 bg-black rounded-full flex items-center justify-center hover:bg-gray-800 transition-colors"
+                  >
+                    <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M15.75 2.25H21a.75.75 0 01.75.75v5.25a.75.75 0 01-1.5 0V4.81L8.03 17.03a.75.75 0 01-1.06-1.06L19.19 3.75h-3.44a.75.75 0 010-1.5z" />
+                      <path d="M5.25 6.75a1.5 1.5 0 00-1.5 1.5v10.5a1.5 1.5 0 001.5 1.5h10.5a1.5 1.5 0 001.5-1.5V10.5a.75.75 0 011.5 0v8.25a3 3 0 01-3 3H5.25a3 3 0 01-3-3V8.25a3 3 0 013-3h8.25a.75.75 0 010 1.5H5.25z" />
+                    </svg>
+                  </a>
+                )}
+              </div>
+            )}
+            {!(projects[selected].github_link || projects[selected].demo_link) && projects[selected].note && (
+              <p className="text-sm text-gray-500 dark:text-gray-400 italic">{projects[selected].note}</p>
+            )}
           </div>
         </div>
         
@@ -517,9 +597,16 @@ function Projects() {
                       <p className="text-sm text-gray-500 dark:text-gray-400 text-center mb-2">
                         {p.date}
                       </p>
-                      <p className="text-xs text-gray-600 dark:text-gray-300 text-center leading-relaxed line-clamp-2">
-                        {p.summary}
-                      </p>
+                      <div className="flex flex-wrap justify-center gap-1.5">
+                        {p.tech.map((t, idx) => (
+                          <span
+                            key={idx}
+                            className="px-2 py-0.5 bg-gray-200 dark:bg-gray-600 text-gray-800 dark:text-white rounded-full text-xs font-medium"
+                          >
+                            {t}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </button>
                 );

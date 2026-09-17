@@ -8,8 +8,11 @@ function Footer() {
         <a href="https://www.linkedin.com/in/igy-chen" target="_blank" rel="noopener noreferrer" className="hover:text-gray-300 transition-colors">
           <i className="fab fa-linkedin fa-2x"></i>
         </a>
+        <a href="mailto:igychen@engineering.upenn.edu" className="hover:text-gray-300 transition-colors">
+          <i className="fas fa-envelope fa-2x"></i>
+        </a>
       </div>
-      <p>&copy; 2025 I Gy Chen. All rights reserved.</p>
+      <p>&copy; {new Date().getFullYear()} I Gy Chen. All rights reserved.</p>
     </footer>
   );
 }

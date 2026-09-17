@@ -38,7 +38,7 @@ function Experience() {
       description: "",
       skills: ["Python", "PyTorch", "Transformers", "OpenCV", "Pillow", "TrOCR", "OCR", "Google Colab"],
       highlights: [
-        "Built a computer vision pipeline for detecting, dewarping, segmenting, and labeling 2,0000+ cuneiform tablet images, producing clean line-level data for OCR/HTR training",
+        "Built a computer vision pipeline for detecting, dewarping, segmenting, and labeling 2,000+ cuneiform tablet images, producing clean line-level data for OCR/HTR training",
         "Developed an OCR workflow using OpenCV preprocessing, TrOCR recognition, and LLM-based text correction, plus CV tools for converting scanned drawings into model-ready line art"
       ],
     },
@@ -75,7 +75,7 @@ function Experience() {
                     {exp.company}
                   </p>
                   <p className="text-sm text-gray-600 dark:text-gray-300">
-                    {exp.period} • {exp.location}
+                    {exp.period}{exp.location && ` • ${exp.location}`}
                   </p>
                 </div>
                 <div className="mt-3 md:mt-0 flex items-start gap-1.5">
@@ -89,22 +89,14 @@ function Experience() {
                       LG AI Talk Concert Video
                     </a>
                   )}
-                  {exp.github && (
-                    <a
-                      href={exp.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center px-3 py-2 rounded-lg transition-colors duration-200 text-xs font-medium bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600"
-                    >
-                      GitHub
-                    </a>
-                  )}
                 </div>
               </div>
               
-              <p className="text-sm text-gray-700 dark:text-gray-300 mb-5 leading-relaxed">
-                {exp.description}
-              </p>
+              {exp.description && (
+                <p className="text-sm text-gray-700 dark:text-gray-300 mb-5 leading-relaxed">
+                  {exp.description}
+                </p>
+              )}
               
               <div className="mb-5">
                 <h4 className="text-base font-semibold text-gray-900 dark:text-white mb-2">Key Achievements:</h4>
@@ -133,7 +125,7 @@ function Experience() {
             </div>
           ))}
         </div>
-        {experiences.length > 3 && (
+        {experiences.length > 2 && (
           <div className="flex justify-center mt-8">
             <button
               onClick={() => setIsExpanded(!isExpanded)}

@@ -1,35 +1,26 @@
 import { useState, useEffect } from 'react';
 import SplashCursor from './SplashCursor';
 
-function Hero({ visitorCardCompleted }) {
+function Hero() {
   const [text, setText] = useState('');
   const [isVisible, setIsVisible] = useState(false);
   const fullText = "I'm I Gy Chen.";
-  
+
   useEffect(() => {
-    // 방문자 카드가 완료된 후에만 애니메이션 시작
-    if (visitorCardCompleted) {
-      // 페이드인 효과
-      setIsVisible(true);
-      
-      // 타이핑 효과
-      let index = 0;
-      const timer = setInterval(() => {
-        if (index < fullText.length) {
-          setText(fullText.slice(0, index + 1));
-          index++;
-        } else {
-          clearInterval(timer);
-        }
-      }, 100);
-      
-      return () => clearInterval(timer);
-    } else {
-      // 방문자 카드가 완료되지 않았을 때는 기본 텍스트 표시
-      setText(fullText);
-      setIsVisible(true);
-    }
-  }, [visitorCardCompleted]);
+    setIsVisible(true);
+
+    let index = 0;
+    const timer = setInterval(() => {
+      if (index < fullText.length) {
+        setText(fullText.slice(0, index + 1));
+        index++;
+      } else {
+        clearInterval(timer);
+      }
+    }, 100);
+
+    return () => clearInterval(timer);
+  }, []);
 
 
 
@@ -48,8 +39,11 @@ function Hero({ visitorCardCompleted }) {
           {text}
           <span className="animate-pulse">|</span>
         </h1>
+        <p className="text-sm md:text-base font-semibold tracking-wide opacity-0 animate-fade-in" style={{ animationDelay: '1s', animationFillMode: 'forwards', color: '#1B3C53' }}>
+          <span className="dark:text-gray-300">Multimodal AI · VLM · RAG · Computer Vision</span>
+        </p>
         <p className="text-xl mt-4 max-w-8xl text-gray-700 dark:text-gray-300 opacity-0 animate-fade-in" style={{ animationDelay: '1.5s', animationFillMode: 'forwards' }}>
-          Computer Science & Statistics student at UC Berkeley. <br />I am actively looking for <strong>full-time internships/research opportunity</strong> for Summer 2026! 
+          First year MSE DSAI student at University of Pennsylvania. <br />I am actively looking for <strong>full-time internships/research opportunity</strong> for Summer 2027! 
         </p>
         <div className="mt-8 flex gap-4 flex-wrap justify-center opacity-0 animate-fade-in" style={{ animationDelay: '2s', animationFillMode: 'forwards' }}>
           <a
