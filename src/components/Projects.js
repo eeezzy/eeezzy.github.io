@@ -12,6 +12,7 @@ import goStopLogo from '../assets/gostop_logo.png';
 import renaultImg from '../assets/proj_renault.png';
 import routemindImg from '../assets/proj_routemind.png';
 import aerrImg from '../assets/proj_aerr.png';
+import yelpImg from '../assets/proj_yelp.png';
 
 function Projects() {
   const projectsData = [
@@ -233,6 +234,27 @@ function Projects() {
       thumbnail: aerrImg,
       demo_link: "https://aerr-report.netlify.app/",
       date: "03/2026 - 05/2026"
+    },
+    {
+      title: "Yelp Review Sentiment Analysis",
+      summary: "An end-to-end NLP pipeline for analyzing Yelp reviews and predicting customer sentiment",
+      detail:
+        `I led the development of an end-to-end machine learning pipeline to analyze Yelp restaurant reviews and predict customer sentiment as part of UC Berkeley's STAT 159 coursework.
+
+        I processed and explored review data to identify patterns in customer ratings and language usage. I applied TF-IDF vectorization to transform unstructured review text into numerical features, then trained a logistic regression classifier to distinguish positive and negative reviews.
+
+        I evaluated model performance and examined influential text features to understand which words and expressions contributed most to sentiment predictions.
+
+        Beyond modeling, I built a reproducible machine learning workflow using Conda, Makefile, Jupyter Notebook, and pytest to automate data processing, testing, and analysis.
+
+        This project strengthened my understanding of NLP, feature engineering, statistical modeling, and reproducible computational research.
+
+        🔍 Key skills: Natural Language Processing, TF-IDF, Logistic Regression, Feature Engineering, Model Evaluation, Reproducible ML Workflows
+        `,
+      tech: ["Python", "Scikit-learn", "Pandas", "NLP", "TF-IDF", "pytest"],
+      thumbnail: yelpImg,
+      github_link: "https://github.com/UCB-stat-159-f25/final-group23",
+      date: "11/2025 - 12/2025"
     },
   ];
 
