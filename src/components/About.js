@@ -2,14 +2,18 @@ import FadeInSection from './FadeInSection';
 import profilePic from '../assets/profile.jpg'; // 이미지 파일은 public 또는 src/assets에 저장
 
 function About() {
+  const showPicture = new URLSearchParams(window.location.search).get('noPicture') !== '1';
+
   return (
     <FadeInSection>
         <section id="about" className="relative py-16 text-center text-black dark:text-white min-h-[800px] bg-white dark:bg-gray-900 flex items-center justify-center group">
-        <img
-        src={profilePic}
-        alt="Background"
-        className="absolute inset-0 w-full h-full object-cover object-[center_30%] opacity-30 group-hover:opacity-10 transition-opacity duration-300"
-        />
+        {showPicture && (
+          <img
+            src={profilePic}
+            alt="Background"
+            className="absolute inset-0 w-full h-full object-cover object-[center_30%] opacity-30 group-hover:opacity-10 transition-opacity duration-300"
+          />
+        )}
         <div className="relative z-10 max-w-5xl mx-auto px-3 text-center">
           <h2 className="text-3xl md:text-5xl font-bold mb-3 md:mb-5">About Me!</h2>
           <h3 className="text-lg md:text-2xl font-bold mb-2">

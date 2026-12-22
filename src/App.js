@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Hero from './components/Hero';
 import About from './components/About';
 import Experience from './components/Experience';
@@ -8,6 +8,16 @@ import './index.css';
 
 function App() {
   const [darkMode, setDarkMode] = useState(false);
+
+  useEffect(() => {
+    const { hash } = window.location;
+    if (hash !== '#experience' && hash !== '#projects') return;
+
+    const frame = requestAnimationFrame(() => {
+      document.getElementById(hash.slice(1))?.scrollIntoView();
+    });
+    return () => cancelAnimationFrame(frame);
+  }, []);
 
   return (
     <div className={darkMode ? 'dark bg-gray-900 text-white' : 'bg-white text-gray-900'}>
